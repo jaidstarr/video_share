@@ -2,3 +2,4 @@
 storage/
 __pycache__/
 *.pyc
+k8\secret.yaml
